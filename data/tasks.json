@@ -1,0 +1,12 @@
+[
+    {
+        "id": "62148caa-e80d-4566-8e80-42340a429cec",
+        "task": "fitnes",
+        "is_completed": true
+    },
+    {
+        "id": "b23fc378-92e4-425e-a911-8137ba4a2cb2",
+        "task": "read book",
+        "is_completed": false
+    }
+]
